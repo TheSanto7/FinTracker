@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2024-10-04",
+    "name": "Flipkart",
+    "amount": 1200,
+    "type": "expense"
+  },
+  {
+    "date": "2024-10-05",
+    "name": "Freelance Pay",
+    "amount": 5000,
+    "type": "income"
+  }
+]

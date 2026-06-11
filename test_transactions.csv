@@ -1,0 +1,6 @@
+Date,Description,Amount,Type
+2024-10-01,Zomato,450.00,Debit
+2024-10-02,Uber,250.00,Debit
+2024-10-03,Salary Credit,85000.00,Credit
+,,0.00,
+Invalid Date,Test,ABC,Expense
